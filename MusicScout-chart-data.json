@@ -336,9 +336,13 @@
     "Ireland": {
       "name": "Official Irish Singles Chart",
       "source": "Official Charts Company / IRMA",
-      "date": "13 November 2026 – 19 November 2026",
+      "date": "20 November 2026 – 26 November 2026",
       "url": "https://www.officialcharts.com/charts/irish-singles-chart/",
       "tracks": [
+        [
+          "MY BODY ISN'T READY",
+          "SOMBR"
+        ],
         [
           "BABYDOLL",
           "JAMIE MILLER"
@@ -350,10 +354,6 @@
         [
           "HOUSEWIFE",
           "TATE MCRAE"
-        ],
-        [
-          "MY BODY ISN'T READY",
-          "SOMBR"
         ]
       ]
     },
