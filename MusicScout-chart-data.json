@@ -263,24 +263,24 @@
     "France": {
       "name": "French Singles Chart",
       "source": "Official Charts Company for SNEP / SCPP",
-      "date": "06 November 2026 – 12 November 2026",
+      "date": "04 December 2026 – 10 December 2026",
       "url": "https://www.officialcharts.com/charts/french-singles-chart/",
       "tracks": [
+        [
+          "FLOWER IN A HURRICANE (FEAT. TAME IMPALA, SZA, KING GIZZARD & THE LIZARD WIZARD) [FROM GTAVI: ORIGINAL SCORE]",
+          "JUSTICE"
+        ],
+        [
+          "DEDANS",
+          "L2B"
+        ],
         [
           "FILLE À PAPA",
           "VACRA, LA RVFLEUZE"
         ],
         [
-          "J'ASSUME",
-          "RNBOI"
-        ],
-        [
           "MÉLO DÉCALÉ",
           "TIAKOLA"
-        ],
-        [
-          "4",
-          "MAUVAIS DJO"
         ]
       ],
       "note": "The linked chart is published by its compiler."
