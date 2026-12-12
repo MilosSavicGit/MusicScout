@@ -44,24 +44,24 @@
     "United Kingdom": {
       "name": "Official Singles Chart Top 100",
       "source": "Official Charts Company",
-      "date": "04 December 2026 – 10 December 2026",
+      "date": "11 December 2026 – 17 December 2026",
       "url": "https://www.officialcharts.com/charts/singles-chart/",
       "tracks": [
-        [
-          "STOP THE WEDDING",
-          "ASHE"
-        ],
         [
           "LAST CHRISTMAS",
           "WHAM"
         ],
         [
-          "FLOWER IN A HURRICANE",
-          "JUSTICE/TAME IMPALA/SZA"
+          "STOP THE WEDDING",
+          "ASHE"
         ],
         [
-          "MY BODY ISN'T READY",
-          "SOMBR"
+          "ALL I WANT FOR CHRISTMAS IS YOU",
+          "MARIAH CAREY"
+        ],
+        [
+          "STEP INTO CHRISTMAS",
+          "ELTON JOHN & CMAT"
         ]
       ]
     },
@@ -336,24 +336,24 @@
     "Ireland": {
       "name": "Official Irish Singles Chart",
       "source": "Official Charts Company / IRMA",
-      "date": "04 December 2026 – 10 December 2026",
+      "date": "11 December 2026 – 17 December 2026",
       "url": "https://www.officialcharts.com/charts/irish-singles-chart/",
       "tracks": [
-        [
-          "MY BODY ISN'T READY",
-          "SOMBR"
-        ],
         [
           "BABYDOLL",
           "JAMIE MILLER"
         ],
         [
-          "STOP THE WEDDING",
-          "ASHE"
-        ],
-        [
           "LAST CHRISTMAS",
           "WHAM"
+        ],
+        [
+          "MY BODY ISN'T READY",
+          "SOMBR"
+        ],
+        [
+          "ALL I WANT FOR CHRISTMAS IS YOU",
+          "MARIAH CAREY"
         ]
       ]
     },
