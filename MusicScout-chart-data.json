@@ -263,7 +263,7 @@
     "France": {
       "name": "French Singles Chart",
       "source": "Official Charts Company for SNEP / SCPP",
-      "date": "04 December 2026 – 10 December 2026",
+      "date": "11 December 2026 – 17 December 2026",
       "url": "https://www.officialcharts.com/charts/french-singles-chart/",
       "tracks": [
         [
@@ -275,12 +275,12 @@
           "L2B"
         ],
         [
-          "FILLE À PAPA",
-          "VACRA, LA RVFLEUZE"
-        ],
-        [
           "MÉLO DÉCALÉ",
           "TIAKOLA"
+        ],
+        [
+          "FILLE À PAPA",
+          "VACRA, LA RVFLEUZE"
         ]
       ],
       "note": "The linked chart is published by its compiler."
